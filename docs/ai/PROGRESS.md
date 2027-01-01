@@ -12,7 +12,7 @@ None — ask Robin. (Repo state is clean: on branch `ai-memory`, only untracked 
 - Wrote `AGENTS.md` (project briefing, verified against source files, workflows, git log)
 - Created `docs/ai/PROGRESS.md`, `docs/ai/DONE.md`
 - Robin confirmed: manual testing on https://seomarketeer.eu; no local lint/test setup; answers folded into AGENTS.md
-- Committed all working-memory files, pushed `ai-memory`, opened PR against `main`
+- Committed all working-memory files, pushed `ai-memory`, opened PR #2 against `main`
 
 ## Decisions
 - AGENTS.md config section documents WordPress options (no `.env` exists in repo)
