@@ -6,7 +6,7 @@ None — ask Robin. (Repo state is clean: on branch `ai-memory`, only untracked 
 
 ## Plan
 - [x] Commit `AGENTS.md` + `docs/ai/` on `ai-memory`, push, open PR against `main`
-- [ ] Optionally delete stale local branch `ai-autoload` (already merged as PR #1) — confirm with Robin
+- [x] Deleted stale local branch `ai-autoload` (already merged as PR #1) — confirmed by Robin
 
 ## Done (current task)
 - Wrote `AGENTS.md` (project briefing, verified against source files, workflows, git log)
